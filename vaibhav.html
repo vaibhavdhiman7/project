@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buy quality second-hand mobiles, earphones and electronics at great prices.">
+    <title>RETECH STORE | Quality Electronics</title>
+
+    <link rel="stylesheet" href="css.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="navbar">
+        <a href="#" class="logo">RE<span>TECH</span>.</a>
+
+        <nav id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#offers">Offers</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button id="themeBtn" class="nav-icon" aria-label="Toggle theme">🌙</button>
+            <button id="cartBtn" class="cart-button">
+                🛒 <span id="cartCount">0</span>
+            </button>
+            <button id="menuBtn" class="menu-btn">☰</button>
+        </div>
+    </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">♻️ SMARTER SHOPPING, BETTER SAVINGS</span>
+
+        <h1>Premium Tech.<br><span>Pre-loved Prices.</span></h1>
+
+        <p>
+            Discover amazing deals on quality pre-owned mobiles,
+            earphones and electronic gadgets. Great technology,
+            affordable prices.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#products" class="primary-btn">Shop Now →</a>
+            <a href="#about" class="secondary-btn">Learn More</a>
+        </div>
+
+        <div class="hero-features">
+            <span>✓ Quality Checked</span>
+            <span>✓ Affordable Prices</span>
+            <span>✓ Great Deals</span>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1000"
+             alt="Smartphone collection">
+        <div class="floating-card">
+            <span>🔥 HOT DEAL</span>
+            <strong>Save up to 40%</strong>
+            <small>On selected gadgets</small>
+        </div>
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+
+<section class="categories section">
+    <div class="heading">
+        <span class="subtitle">SHOP BY CATEGORY</span>
+        <h2>Find Your Favourite Gadgets</h2>
+    </div>
+
+    <div class="category-grid">
+        <button class="category-card" data-category="Mobiles">
+            <span>📱</span>
+            <strong>Mobiles</strong>
+        </button>
+
+        <button class="category-card" data-category="Earphones">
+            <span>🎧</span>
+            <strong>Earphones</strong>
+        </button>
+
+        <button class="category-card" data-category="Accessories">
+            <span>🔌</span>
+            <strong>Accessories</strong>
+        </button>
+
+        <button class="category-card" data-category="Smartwatches">
+            <span>⌚</span>
+            <strong>Smartwatches</strong>
+        </button>
+
+        <button class="category-card" data-category="Speakers">
+            <span>🔊</span>
+            <strong>Speakers</strong>
+        </button>
+
+        <button class="category-card" data-category="All">
+            <span>🛍️</span>
+            <strong>All Products</strong>
+        </button>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products-section section" id="products">
+
+    <div class="heading product-heading">
+        <div>
+            <span class="subtitle">OUR COLLECTION</span>
+            <h2>Explore Our Products</h2>
+            <p>Great gadgets. Great prices.</p>
+        </div>
+    </div>
+
+    <div class="filter-area">
+        <div class="search-box">
+            <span>🔍</span>
+            <input type="search" id="searchInput"
+                   placeholder="Search mobiles, earphones...">
+        </div>
+
+        <select id="sortSelect">
+            <option value="default">Sort By</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+        </select>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <p class="empty-message" id="emptyMessage" hidden>
+        No products found. Try another search.
+    </p>
+</section>
+
+<!-- OFFER -->
+
+<section class="offer-section" id="offers">
+    <div>
+        <span class="subtitle">LIMITED TIME DEALS</span>
+        <h2>Upgrade Your Tech.<br>Not Your Budget.</h2>
+        <p>Explore affordable gadgets and pre-owned electronics.</p>
+        <a href="#products" class="offer-btn">Explore Deals →</a>
+    </div>
+
+    <div class="offer-emoji">🎧 📱</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="section benefits" id="about">
+    <div class="heading">
+        <span class="subtitle">WHY RETECH?</span>
+        <h2>Shopping Made Smarter</h2>
+    </div>
+
+    <div class="benefit-grid">
+        <div class="benefit-card">
+            <span>💰</span>
+            <h3>Affordable Prices</h3>
+            <p>Find electronics that fit your budget.</p>
+        </div>
+
+        <div class="benefit-card">
+            <span>🔍</span>
+            <h3>Quality Checked</h3>
+            <p>Products can be inspected and tested before sale.</p>
+        </div>
+
+        <div class="benefit-card">
+            <span>♻️</span>
+            <h3>Eco Friendly</h3>
+            <p>Give electronics another life and reduce e-waste.</p>
+        </div>
+
+        <div class="benefit-card">
+            <span>🤝</span>
+            <h3>Customer Support</h3>
+            <p>Get help choosing the right gadget.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+</main>
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div>
+            <a href="#" class="logo footer-logo">RE<span>TECH</span>.</a>
+            <p>Your destination for affordable second-hand electronics.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#offers">Offers</a>
+            <a href="#about">About Us</a>
+        </div>
+
+        <div>
+            <h3>Contact Us</h3>
+            <p>📞 +91 9416366939 </p>
+            <p>📍 main market near PNB bank Naraingarh, Ambala</p>
+            <p>✉️ dhimanvaibav321@email.com</p>
+        </div>
+    </div>
+
+    <div class="copyright">
+        © 2026 RETECH STORE. All rights reserved.
+    </div>
+</footer>
+
+<!-- SHOPPING CART -->
+
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+        <h2>🛒 Your Cart</h2>
+        <button id="closeCart">✕</button>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+        <p>Your cart is empty.</p>
+    </div>
+
+    <div class="cart-footer">
+        <div class="total-row">
+            <strong>Total</strong>
+            <strong id="cartTotal">₹0</strong>
+        </div>
+
+        <button id="checkoutBtn" class="checkout-btn">
+            Order on WhatsApp →
+        </button>
+    </div>
+</aside>
+
+<script src="jjj.js"></script>
+
+</body>
+</html>
